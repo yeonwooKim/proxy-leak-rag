@@ -1,0 +1,19 @@
+{
+  "script": "00_build_calibration.py",
+  "seed": null,
+  "params": {
+    "배분": "시도 실측 × 시도 내 균등"
+  },
+  "inputs": [
+    "202606_202606_연령별인구현황_월간.csv",
+    "HIRA_다빈도질병통계_2025_외래.xlsx"
+  ],
+  "git_commit": "unknown",
+  "generated_at": "2026-11-03T10:34:32+00:00",
+  "output": "region.csv",
+  "toolchain": {
+    "numpy": "2.4.6",
+    "pandas": "2.3.3",
+    "openpyxl": "3.1.5"
+  }
+}

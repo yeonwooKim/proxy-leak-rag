@@ -1,0 +1,32 @@
+{
+  "script": "14_mcnemar_proxy.py",
+  "seed": null,
+  "params": {
+    "pairs": [
+      [
+        "ldiv_k5l3",
+        "ldiv_proxysup"
+      ],
+      [
+        "ldiv_k5l3",
+        "prior_baseline"
+      ],
+      [
+        "noprot",
+        "prior_baseline"
+      ]
+    ],
+    "test": "exact binomial on discordant pairs"
+  },
+  "inputs": [
+    "a2_main.csv"
+  ],
+  "git_commit": "bf08fb8-dirty",
+  "generated_at": "2026-10-04T12:28:07+00:00",
+  "output": "mcnemar_proxy_main.csv",
+  "toolchain": {
+    "numpy": "2.2.6",
+    "pandas": "2.3.3",
+    "openpyxl": "3.1.5"
+  }
+}

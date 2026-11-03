@@ -1,0 +1,35 @@
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+
+# 비밀
+.env
+.env.*
+!.env.example
+
+# 벡터DB (04_build_rag.py로 재생성)
+.chroma/
+chroma/
+
+# ARX JAR (README "ARX 설치"로 각자 받음)
+lib/
+
+# Release 자산(scripts/fetch_data.py로 받음)과 재생성 KB — 커밋하지 않는다
+data/kb/
+results/raw_responses/
+results/attacks/
+data/base/base_100k.csv
+data/base/base_100k.csv.meta.json
+data/base/base_injected_*.csv
+data/base/base_injected_*.csv.meta.json
+results/scores/a2_main.csv
+results/scores/a2_main.csv.meta.json
+proxy-leak-rag-data-*.zip
+
+# 테스트가 만드는 파일럿 규모 산출물
+data/base/*_pilot*

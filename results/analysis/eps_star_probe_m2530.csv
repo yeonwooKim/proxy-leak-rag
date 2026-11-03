@@ -1,0 +1,17 @@
+﻿scale,synth,k,m,eps_star,eps_star_monotone,pass_0.5,pass_1,pass_2,pass_5,pass_10,pass_nonpriv,nonpriv_pass,eps,m_star,m_star_monotone
+probe_m2530,mst,5,25.0,"[1, 2)","[1, 2)",True,True,False,False,False,False,False,,,
+probe_m2530,mst,5,30.0,"[0.5, 1)","[0.5, 1)",True,False,False,False,False,False,False,,,
+probe_m2530,mst,5,,,,,,,,,,,0.5,≥30,≥30
+probe_m2530,mst,5,,,,,,,,,,,1,"[25, 30)","[25, 30)"
+probe_m2530,mst,5,,,,,,,,,,,2,없음,없음
+probe_m2530,mst,5,,,,,,,,,,,5,없음,없음
+probe_m2530,mst,5,,,,,,,,,,,10,없음,없음
+probe_m2530,mst,5,,,,,,,,,,,nonpriv,없음,없음
+probe_m2530,mst,3,25.0,≥10,≥10,True,True,True,True,True,True,True,,,
+probe_m2530,mst,3,30.0,≥10,≥10,True,True,True,True,True,True,True,,,
+probe_m2530,mst,3,,,,,,,,,,,0.5,≥30,≥30
+probe_m2530,mst,3,,,,,,,,,,,1,≥30,≥30
+probe_m2530,mst,3,,,,,,,,,,,2,≥30,≥30
+probe_m2530,mst,3,,,,,,,,,,,5,≥30,≥30
+probe_m2530,mst,3,,,,,,,,,,,10,≥30,≥30
+probe_m2530,mst,3,,,,,,,,,,,nonpriv,≥30,≥30

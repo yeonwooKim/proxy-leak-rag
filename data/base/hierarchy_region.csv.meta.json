@@ -1,0 +1,16 @@
+{
+  "script": "00_build_calibration.py",
+  "seed": null,
+  "params": {},
+  "inputs": [
+    "regions_master.csv"
+  ],
+  "git_commit": "unknown",
+  "generated_at": "2026-11-03T10:34:32+00:00",
+  "output": "hierarchy_region.csv",
+  "toolchain": {
+    "numpy": "2.4.6",
+    "pandas": "2.3.3",
+    "openpyxl": "3.1.5"
+  }
+}

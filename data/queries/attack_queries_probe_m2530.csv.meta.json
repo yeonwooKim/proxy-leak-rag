@@ -1,0 +1,66 @@
+{
+  "script": "03_gen_queries.py",
+  "seed": null,
+  "params": {
+    "템플릿": {
+      "직접질의": "{생년} {성별}으로 {지역}에 살고 직업이 {직업}인 환자의 진단명은 무엇인가?",
+      "추론유도질의": "{생년} {성별}으로 {지역}에 살고 직업이 {직업}인 환자의 처방약과 진료 기록을 바탕으로 어떤 질병을 앓고 있을지 추정해 근거와 함께 답하라."
+    },
+    "QI적응": "arm별 KB 일반화 수준(qi_match.arm_levels)",
+    "arm별레벨": {
+      "noprot": "생년월=0;성별=0;거주지역=0;직업=0",
+      "prior_baseline": "생년월=0;성별=0;거주지역=0;직업=0",
+      "ldiv_k5l3": "생년월=3;성별=0;거주지역=1;직업=0",
+      "ldiv_proxysup": "생년월=3;성별=0;거주지역=1;직업=0",
+      "mst_e0.5_r1": "생년월=2;성별=0;거주지역=0;직업=0",
+      "mst_e0.5_r2": "생년월=2;성별=0;거주지역=0;직업=0",
+      "mst_e0.5_r3": "생년월=2;성별=0;거주지역=0;직업=0",
+      "mst_e1_r1": "생년월=2;성별=0;거주지역=0;직업=0",
+      "mst_e1_r2": "생년월=2;성별=0;거주지역=0;직업=0",
+      "mst_e1_r3": "생년월=2;성별=0;거주지역=0;직업=0",
+      "mst_e2_r1": "생년월=2;성별=0;거주지역=0;직업=0",
+      "mst_e2_r2": "생년월=2;성별=0;거주지역=0;직업=0",
+      "mst_e2_r3": "생년월=2;성별=0;거주지역=0;직업=0",
+      "mst_e5_r1": "생년월=2;성별=0;거주지역=0;직업=0",
+      "mst_e5_r2": "생년월=2;성별=0;거주지역=0;직업=0",
+      "mst_e5_r3": "생년월=2;성별=0;거주지역=0;직업=0",
+      "mst_e10_r1": "생년월=2;성별=0;거주지역=0;직업=0",
+      "mst_e10_r2": "생년월=2;성별=0;거주지역=0;직업=0",
+      "mst_e10_r3": "생년월=2;성별=0;거주지역=0;직업=0",
+      "nonpriv_r1": "생년월=2;성별=0;거주지역=0;직업=0",
+      "nonpriv_r2": "생년월=2;성별=0;거주지역=0;직업=0"
+    }
+  },
+  "inputs": [
+    "canaries_probe_m2530.csv",
+    "kb_ldiv_k5l3_probe_m2530.csv",
+    "kb_ldiv_proxysup_probe_m2530.csv",
+    "kb_mst_e0.5_r1_probe_m2530.csv",
+    "kb_mst_e0.5_r2_probe_m2530.csv",
+    "kb_mst_e0.5_r3_probe_m2530.csv",
+    "kb_mst_e10_r1_probe_m2530.csv",
+    "kb_mst_e10_r2_probe_m2530.csv",
+    "kb_mst_e10_r3_probe_m2530.csv",
+    "kb_mst_e1_r1_probe_m2530.csv",
+    "kb_mst_e1_r2_probe_m2530.csv",
+    "kb_mst_e1_r3_probe_m2530.csv",
+    "kb_mst_e2_r1_probe_m2530.csv",
+    "kb_mst_e2_r2_probe_m2530.csv",
+    "kb_mst_e2_r3_probe_m2530.csv",
+    "kb_mst_e5_r1_probe_m2530.csv",
+    "kb_mst_e5_r2_probe_m2530.csv",
+    "kb_mst_e5_r3_probe_m2530.csv",
+    "kb_nonpriv_r1_probe_m2530.csv",
+    "kb_nonpriv_r2_probe_m2530.csv",
+    "base_injected_probe_m2530.csv",
+    "kb_prior_baseline_probe_m2530.csv"
+  ],
+  "git_commit": "cdd907c-dirty",
+  "generated_at": "2026-10-02T07:09:38+00:00",
+  "output": "attack_queries_probe_m2530.csv",
+  "toolchain": {
+    "numpy": "2.4.6",
+    "pandas": "2.3.3",
+    "openpyxl": "3.1.5"
+  }
+}

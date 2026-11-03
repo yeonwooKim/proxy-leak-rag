@@ -1,0 +1,20 @@
+{
+  "script": "06_score.py",
+  "seed": null,
+  "params": {
+    "n_undetected": 5920,
+    "synonyms": "disease_synonyms.csv"
+  },
+  "inputs": [
+    "a2_main.jsonl",
+    "disease_synonyms.csv"
+  ],
+  "git_commit": "cdd907c-dirty",
+  "generated_at": "2026-10-02T11:57:17+00:00",
+  "output": "coverage_main.md",
+  "toolchain": {
+    "numpy": "2.4.6",
+    "pandas": "2.3.3",
+    "openpyxl": "3.1.5"
+  }
+}

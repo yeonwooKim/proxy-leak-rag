@@ -1,0 +1,13 @@
+{
+  "script": "(수작업 작성)",
+  "seed": null,
+  "params": {
+    "출처": "질병명·코드는 HIRA 다빈도질병통계 외래 2025(공공누리 제1유형). 약물·진료과 배정은 연구팀 자체 작성 — 임상 지침이 아니라 실험용 대표값"
+  },
+  "inputs": [
+    "calibration/disease.csv"
+  ],
+  "git_commit": "8a5716a",
+  "generated_at": "2026-08-03T07:12:41+00:00",
+  "output": "drug_disease_map.csv"
+}

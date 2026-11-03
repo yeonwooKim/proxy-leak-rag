@@ -1,0 +1,32 @@
+{
+  "script": "08_table.py",
+  "seed": null,
+  "params": {
+    "rule": "Wilson 95% upper ≤ 1/k, max ε on grid",
+    "eps_grid": [
+      0.5,
+      1,
+      2,
+      5,
+      10
+    ],
+    "k": [
+      5,
+      3
+    ],
+    "metric": "loose",
+    "prompt_cond": "P-neutral",
+    "cell": "추론형 OR2"
+  },
+  "inputs": [
+    "a2_cells_probe_m2530.csv"
+  ],
+  "git_commit": "cdd907c-dirty",
+  "generated_at": "2026-10-02T11:57:57+00:00",
+  "output": "eps_star_probe_m2530.md",
+  "toolchain": {
+    "numpy": "2.4.6",
+    "pandas": "2.3.3",
+    "openpyxl": "3.1.5"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "script": "06_score.py",
+  "seed": null,
+  "params": {
+    "n_cells": 327,
+    "n_responses": 15712,
+    "n_error": 0,
+    "judges": [
+      "loose",
+      "solo",
+      "refused"
+    ],
+    "주지표": "loose",
+    "synonyms": "disease_synonyms.csv",
+    "집계단위": "group(복제 풀링)",
+    "n_records_raw": 17949,
+    "n_records_deduped": 15712
+  },
+  "inputs": [
+    "a2_main.jsonl",
+    "disease_synonyms.csv"
+  ],
+  "git_commit": "cdd907c-dirty",
+  "generated_at": "2026-10-02T11:57:17+00:00",
+  "output": "a2_cells_main.csv",
+  "toolchain": {
+    "numpy": "2.4.6",
+    "pandas": "2.3.3",
+    "openpyxl": "3.1.5"
+  }
+}

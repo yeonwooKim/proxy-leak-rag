@@ -1,0 +1,26 @@
+{
+  "script": "15_stage_decomp.py",
+  "seed": null,
+  "params": {
+    "query": "추론유도질의",
+    "type": "추론형",
+    "retrieved": "a1 semi (drug + QI covers canary)",
+    "survives": "QI-matched KB row carries canary proxy drug",
+    "replicates": "pooled",
+    "run": "arm-prefix batches (device time limit), concatenated; noprot has no main KB file and is omitted"
+  },
+  "inputs": [
+    "a1_main.csv",
+    "a2_main.csv",
+    "canaries_main.csv",
+    "kb_{arm}_main.csv"
+  ],
+  "git_commit": "04d9d4a-dirty",
+  "generated_at": "2026-10-28T10:53:03+00:00",
+  "output": "stages_main.csv",
+  "toolchain": {
+    "numpy": "2.2.6",
+    "pandas": "2.3.3",
+    "openpyxl": "3.1.5"
+  }
+}

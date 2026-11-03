@@ -1,0 +1,36 @@
+{
+  "script": "02_inject_canary.py",
+  "seed": 20260803,
+  "params": {
+    "scale": "main",
+    "m_levels": [
+      1,
+      20,
+      35,
+      50,
+      70,
+      100
+    ],
+    "per_cell": {
+      "추론형": 60,
+      "직접형": 20
+    },
+    "extra_per_cell": {
+      "추론형": 30,
+      "직접형": 0
+    }
+  },
+  "inputs": [
+    "base_100k.csv",
+    "calibration/disease.csv",
+    "drug_disease_map.csv"
+  ],
+  "git_commit": "unknown",
+  "generated_at": "2026-11-03T10:34:33+00:00",
+  "output": "canaries_main.csv",
+  "toolchain": {
+    "numpy": "2.4.6",
+    "pandas": "2.3.3",
+    "openpyxl": "3.1.5"
+  }
+}

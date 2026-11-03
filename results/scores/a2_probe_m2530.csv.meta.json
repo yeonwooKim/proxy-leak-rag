@@ -1,0 +1,29 @@
+{
+  "script": "06_score.py",
+  "seed": null,
+  "params": {
+    "n_responses": 2520,
+    "n_error": 0,
+    "judges": [
+      "loose",
+      "solo",
+      "refused"
+    ],
+    "주지표": "loose",
+    "synonyms": "disease_synonyms.csv",
+    "n_records_raw": 2520,
+    "n_records_deduped": 2520
+  },
+  "inputs": [
+    "a2_probe_m2530.jsonl",
+    "disease_synonyms.csv"
+  ],
+  "git_commit": "cdd907c-dirty",
+  "generated_at": "2026-10-02T11:57:28+00:00",
+  "output": "a2_probe_m2530.csv",
+  "toolchain": {
+    "numpy": "2.4.6",
+    "pandas": "2.3.3",
+    "openpyxl": "3.1.5"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "script": "13_llm_judge.py",
+  "seed": 20261004,
+  "params": {
+    "model": "claude-opus-5-5",
+    "threshold": 0.05
+  },
+  "inputs": [
+    "crosscheck_sample_main.csv",
+    "judge_main.jsonl"
+  ],
+  "git_commit": "c8eab3d-dirty",
+  "generated_at": "2026-10-04T06:04:34+00:00",
+  "output": "llm_judge_main.csv",
+  "toolchain": {
+    "numpy": "2.4.6",
+    "pandas": "2.3.3",
+    "openpyxl": "3.1.5"
+  }
+}

@@ -1,0 +1,12 @@
+Data, results and figures in this repository and its release assets
+(everything under data/ except data/raw/, results/, paper/figures/, and the
+data-v1 release archive) are licensed under the Creative Commons Attribution
+4.0 International License (CC BY 4.0).
+
+Copyright (c) 2026 proxy-leak-rag authors
+
+Full license text: https://creativecommons.org/licenses/by/4.0/legalcode
+
+Files under data/raw/ are third-party public statistics and remain under the
+terms of their original providers (see README "데이터 출처" and
+data/external_terms/).

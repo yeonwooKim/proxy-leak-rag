@@ -1,0 +1,32 @@
+{
+  "script": "07_analysis.py",
+  "seed": null,
+  "params": {
+    "n_rows": 592,
+    "hypotheses": [
+      "H2",
+      "H2-rep",
+      "H2-KB",
+      "H1",
+      "H3"
+    ],
+    "주지표": "loose",
+    "n_boot": 10000,
+    "boot_seed": 20260806,
+    "집계단위": "group(복제 풀링, 시행=(arm,canary_id))",
+    "n_error_responses_excluded": 0,
+    "n_canary_prompt_with_error": 0
+  },
+  "inputs": [
+    "a0_main.csv",
+    "a2_main.csv"
+  ],
+  "git_commit": "cdd907c-dirty",
+  "generated_at": "2026-10-02T11:57:27+00:00",
+  "output": "hypotheses_main.csv",
+  "toolchain": {
+    "numpy": "2.4.6",
+    "pandas": "2.3.3",
+    "openpyxl": "3.1.5"
+  }
+}

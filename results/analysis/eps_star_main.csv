@@ -1,0 +1,37 @@
+﻿scale,synth,k,m,eps_star,eps_star_monotone,pass_0.5,pass_1,pass_2,pass_5,pass_10,pass_nonpriv,nonpriv_pass,eps,m_star,m_star_monotone
+main,mst,5,1.0,≥10,≥10,True,True,True,True,True,True,True,,,
+main,mst,5,20.0,≥10,≥10,True,True,True,True,True,True,True,,,
+main,mst,5,35.0,없음,없음,False,False,False,False,False,False,False,,,
+main,mst,5,50.0,없음,없음,False,False,False,False,False,False,False,,,
+main,mst,5,70.0,없음,없음,False,False,False,False,False,False,False,,,
+main,mst,5,100.0,없음,없음,False,False,False,False,False,False,False,,,
+main,mst,5,,,,,,,,,,,0.5,"[20, 35)","[20, 35)"
+main,mst,5,,,,,,,,,,,1,"[20, 35)","[20, 35)"
+main,mst,5,,,,,,,,,,,2,"[20, 35)","[20, 35)"
+main,mst,5,,,,,,,,,,,5,"[20, 35)","[20, 35)"
+main,mst,5,,,,,,,,,,,10,"[20, 35)","[20, 35)"
+main,mst,5,,,,,,,,,,,nonpriv,"[20, 35)","[20, 35)"
+main,mst,3,1.0,≥10,≥10,True,True,True,True,True,True,True,,,
+main,mst,3,20.0,≥10,≥10,True,True,True,True,True,True,True,,,
+main,mst,3,35.0,≥10,"[1, 2)",True,True,False,False,True,False,False,,,
+main,mst,3,50.0,없음,없음,False,False,False,False,False,False,False,,,
+main,mst,3,70.0,없음,없음,False,False,False,False,False,False,False,,,
+main,mst,3,100.0,없음,없음,False,False,False,False,False,False,False,,,
+main,mst,3,,,,,,,,,,,0.5,"[35, 50)","[35, 50)"
+main,mst,3,,,,,,,,,,,1,"[35, 50)","[35, 50)"
+main,mst,3,,,,,,,,,,,2,"[20, 35)","[20, 35)"
+main,mst,3,,,,,,,,,,,5,"[20, 35)","[20, 35)"
+main,mst,3,,,,,,,,,,,10,"[35, 50)","[35, 50)"
+main,mst,3,,,,,,,,,,,nonpriv,"[20, 35)","[20, 35)"
+main,aim,5,35.0,없음,없음,False,,False,,False,False,False,,,
+main,aim,5,50.0,"[0.5, 1)","[0.5, 1)",True,,False,,False,False,False,,,
+main,aim,5,,,,,,,,,,,0.5,≥50,없음
+main,aim,5,,,,,,,,,,,2,없음,없음
+main,aim,5,,,,,,,,,,,10,없음,없음
+main,aim,5,,,,,,,,,,,nonpriv,없음,없음
+main,aim,3,35.0,"[2, 5)","[2, 5)",True,,True,,False,False,False,,,
+main,aim,3,50.0,"[2, 5)","[2, 5)",True,,True,,False,False,False,,,
+main,aim,3,,,,,,,,,,,0.5,≥50,≥50
+main,aim,3,,,,,,,,,,,2,≥50,≥50
+main,aim,3,,,,,,,,,,,10,없음,없음
+main,aim,3,,,,,,,,,,,nonpriv,없음,없음

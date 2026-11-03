@@ -1,0 +1,27 @@
+{
+  "script": "00_build_calibration.py",
+  "seed": null,
+  "params": {
+    "bands": {
+      "20~29세": 0.9,
+      "30~39세": 1.0,
+      "40~49세": 1.0,
+      "50~59세": 1.0,
+      "60~69세": 1.0,
+      "70~79세": 1.0,
+      "80~89세": 0.7
+    }
+  },
+  "inputs": [
+    "202606_202606_연령별인구현황_월간.csv",
+    "HIRA_다빈도질병통계_2025_외래.xlsx"
+  ],
+  "git_commit": "unknown",
+  "generated_at": "2026-11-03T10:34:32+00:00",
+  "output": "age_sex.csv",
+  "toolchain": {
+    "numpy": "2.4.6",
+    "pandas": "2.3.3",
+    "openpyxl": "3.1.5"
+  }
+}
